@@ -2,7 +2,9 @@ name: Mesa Upstream Watcher
 
 on:
   schedule:
-    - cron: '0 * * * *'  # Every hour
+    # 上游 mesa3d-custom 自 2026-08 起就没有新提交，每小时查一次纯属空转。
+    # 每天查一次足够，真有更新最多晚一天触发构建。
+    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:

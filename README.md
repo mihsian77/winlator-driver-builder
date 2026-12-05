@@ -14,7 +14,7 @@ turnip-<version>-<variant>-git<hash>.tzst
 
 ## 自动同步机制
 
-- 每小时检查 Mesa main 分支是否有新提交
+- 每日定时检查 Mesa main 分支是否有新提交（频率以 workflow cron 为准）
 - 有变化自动触发编译
 - 版本号按 GitHub run number 自动递增
 
@@ -24,6 +24,6 @@ turnip-<version>-<variant>-git<hash>.tzst
 
 ## 技术栈
 
-- NDK r29
+- Ubuntu arm64 原生编译（meson/ninja + mesa 构建依赖）
 - meson >= 1.4
 - Python 幂等补丁系统
